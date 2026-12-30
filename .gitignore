@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+cnn_artifacts/
+timeseries_artifacts/
+*.keras
+*.npz
+*_models_and_results.zip
+rag_artifacts/
